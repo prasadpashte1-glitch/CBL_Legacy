@@ -113,8 +113,13 @@ class TestOperations:
 
         assert self.ops.operation_type == "UNKNOW"  # Truncated to 6 chars
 
-    def test_operation_type_formatting(self):
+    @patch("builtins.input", return_value="100.00")
+    @patch("builtins.print")
+    @patch("reapp_python_project.operations.data_program")
+    def test_operation_type_formatting(self, mock_data_program, mock_print, mock_input):
         """Test operation type formatting with padding and truncation."""
+        mock_data_program.return_value = Decimal("1000.00")
+
         self.ops.execute("total")
         assert self.ops.operation_type == "TOTAL "
 

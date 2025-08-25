@@ -11,7 +11,3 @@ def test_main():
 async def test_async_main():
     main()
     assert True
-
-
-def test_intentional_fail():
-    assert False

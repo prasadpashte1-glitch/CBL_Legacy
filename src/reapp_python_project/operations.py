@@ -1,4 +1,4 @@
-from decimal import Decimal
+from decimal import Decimal, InvalidOperation
 from reapp_python_project.data import data_program
 
 
@@ -53,7 +53,7 @@ class Operations:
 
             print(f"Amount credited. New balance: {self.final_balance:.2f}")
 
-        except (ValueError, TypeError):
+        except (ValueError, TypeError, InvalidOperation):
             print("Invalid amount entered.")
 
     def _handle_debit_operation(self) -> None:
@@ -78,7 +78,7 @@ class Operations:
             else:
                 print("Insufficient funds for this debit.")
 
-        except (ValueError, TypeError):
+        except (ValueError, TypeError, InvalidOperation):
             print("Invalid amount entered.")
 
 
