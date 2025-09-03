@@ -1,0 +1,8 @@
+# Python Account Management System Requirements
+# Core application uses only Python standard library
+
+# Development and testing dependencies
+pytest>=8.0.0           # Testing framework
+pytest-cov>=4.0.0       # Coverage reporting
+pytest-mock>=3.10.0     # Mocking support
+coverage>=7.0.0         # Coverage measurement

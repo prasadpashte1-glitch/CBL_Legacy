@@ -9,3 +9,12 @@ node_modules/
 
 # node-accounting-app
 node-accounting-app/*
+
+# python-accounting-app useless files
+
+# __pycache__ directories
+__pycache__/
+
+# coverage reports
+.coverage
+htmlcov/
